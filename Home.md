@@ -1,5 +1,7 @@
 # Skyboard
 
+![Skyboard: a picture of the project above a band with its logo, its name and skyboard.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Skyboard-Platform-React/images/banner.jpg)
+
 Skyboard answers "what is it like at the airport right now?": current METAR weather, TAF forecasts, runways and a map of about 380 airports in Poland and Europe, plus the aircraft over Poland from the latest OpenSky snapshot. Every number shows its source and time. Polish is at `/`, English at `/en/`.
 
 It is a static React 19 site served by GitHub Pages. A scheduled GitHub Actions job fetches open data every three hours, commits JSON snapshots to `data/` and triggers a deploy. There is no server and no API key.
@@ -15,9 +17,15 @@ It is a static React 19 site served by GitHub Pages. A scheduled GitHub Actions 
 - Board: every Polish airport, a TAF decoded into plain words, and aircraft over Poland with a followed callsign.
 - Dark and light themes, WCAG 2.2 AA checked with axe-core, redirects from old Polish slugs.
 
+![Skyboard home page in light theme](https://raw.githubusercontent.com/dawidolko/Skyboard-Platform-React/main/docs/readme/home-light.png)
+
+![Skyboard airport page in light theme](https://raw.githubusercontent.com/dawidolko/Skyboard-Platform-React/main/docs/readme/airport-light.png)
+
 ## Data sources
 
 OurAirports (airports, runways), aviationweather.gov Data API (METAR, TAF), OpenSky Network REST API (anonymous), Wikidata SPARQL (Polish names) and Natural Earth (outlines). Terms: [.docs/data-sources.md](https://github.com/dawidolko/Skyboard-Platform-React/blob/main/.docs/data-sources.md).
+
+![Skyboard map page in dark theme](https://raw.githubusercontent.com/dawidolko/Skyboard-Platform-React/main/docs/readme/map-dark.png)
 
 ## Tech stack
 
